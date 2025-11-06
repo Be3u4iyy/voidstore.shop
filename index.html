@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="author" content="Be3u4iy">
+    <meta name="description" content="VOID - Premium Brutalist Sneaker Store">
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>VOID — Premium Brutalist Store by Be3u4iy</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..800&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/core.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-hover>VOID<div data-hover-bounds></div></a>
+            <ul class="nav-menu">
+                <li><a href="index.html#products" class="nav-link" data-hover>SHOP<div data-hover-bounds></div></a></li>
+                <li><a href="index.html#gallery" class="nav-link" data-hover>ARCHIVE<div data-hover-bounds></div></a></li>
+                <li><a href="index.html#stats" class="nav-link" data-hover>ABOUT<div data-hover-bounds></div></a></li>
+                <li><a href="index.html#footer" class="nav-link" data-hover>CONTACT<div data-hover-bounds></div></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-grid">
+            <div class="hero-left">
+                <h1 class="hero-title">
+                    <span>MINIMAL</span>
+                    <span class="text-stroke">BRUTAL</span>
+                    <span>FUTURE</span>
+                </h1>
+                <p class="hero-subtitle">Exclusive Sneaker Archive — Since 2024</p>
+                <div class="btn-group">
+                    <a href="#products" class="liquid-btn" data-hover><span>EXPLORE COLLECTION</span><div data-hover-bounds></div></a>
+                    <a href="#gallery" class="liquid-btn" data-hover><span>VIEW ARCHIVE</span><div data-hover-bounds></div></a>
+                </div>
+            </div>
+            <div class="hero-right"><div id="canvas-3d"></div></div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section" style="padding-top:0;padding-bottom:0">
+        <div class="gallery-grid">
+            <div class="gallery-item magnetic-fast" data-hover>
+                <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&h=800&fit=crop&q=80" alt="Sneaker Collection">
+                <div data-hover-bounds></div>
+            </div>
+            <div class="gallery-item magnetic-fast" data-hover>
+                <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop&q=80" alt="Premium Kicks">
+                <div data-hover-bounds></div>
+            </div>
+            <div class="gallery-item magnetic-fast" data-hover>
+                <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&h=800&fit=crop&q=80" alt="Street Style">
+                <div data-hover-bounds></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item"><div class="stat-number">2.5K</div><div class="stat-label">Exclusive Items</div></div>
+            <div class="stat-item"><div class="stat-number">150+</div><div class="stat-label">Premium Brands</div></div>
+            <div class="stat-item"><div class="stat-number">99%</div><div class="stat-label">Satisfaction</div></div>
+            <div class="stat-item"><div class="stat-number">24H</div><div class="stat-label">Fast Delivery</div></div>
+        </div>
+    </section>
+
+    <section class="marquee-section">
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <div class="marquee-item">NIKE</div>
+                <div class="marquee-item">ADIDAS</div>
+                <div class="marquee-item">OFF-WHITE</div>
+                <div class="marquee-item">YEEZY</div>
+                <div class="marquee-item">JORDAN</div>
+                <div class="marquee-item">BALENCIAGA</div>
+                <div class="marquee-item">SUPREME</div>
+                <div class="marquee-item">GUCCI</div>
+            </div>
+            <div class="marquee-track" aria-hidden="true">
+                <div class="marquee-item">NIKE</div>
+                <div class="marquee-item">ADIDAS</div>
+                <div class="marquee-item">OFF-WHITE</div>
+                <div class="marquee-item">YEEZY</div>
+                <div class="marquee-item">JORDAN</div>
+                <div class="marquee-item">BALENCIAGA</div>
+                <div class="marquee-item">SUPREME</div>
+                <div class="marquee-item">GUCCI</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section">
+        <div class="section-header">
+            <h2 class="section-title">LATEST DROPS</h2>
+            <span class="section-counter">[12 ITEMS]</span>
+        </div>
+        <div class="product-grid">
+            <div class="product-card" data-hover>
+                <div class="product-badge">NEW</div>
+                <div class="product-image"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=800&fit=crop&q=80" alt="Nike Air Force"></div>
+                <div class="product-info"><h3 class="product-name">AIR FORCE 1 LOW</h3><p class="product-price">$150 USD</p></div>
+                <div data-hover-bounds></div>
+            </div>
+            <div class="product-card" data-hover>
+                <div class="product-badge">HOT</div>
+                <div class="product-image"><img src="https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&h=800&fit=crop&q=80" alt="Yeezy Foam"></div>
+                <div class="product-info"><h3 class="product-name">YEEZY FOAM RUNNER</h3><p class="product-price">$280 USD</p></div>
+                <div data-hover-bounds></div>
+            </div>
+            <div class="product-card" data-hover>
+                <div class="product-image"><img src="https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=600&h=800&fit=crop&q=80" alt="Off-White"></div>
+                <div class="product-info"><h3 class="product-name">OFF-WHITE DUNK</h3><p class="product-price">$450 USD</p></div>
+                <div data-hover-bounds></div>
+            </div>
+            <div class="product-card" data-hover>
+                <div class="product-badge">LIMITED</div>
+                <div class="product-image"><img src="https://images.unsplash.com/photo-1612902456551-333ac5afa26e?w=600&h=800&fit=crop&q=80" alt="Jordan High"></div>
+                <div class="product-info"><h3 class="product-name">JORDAN 1 HIGH OG</h3><p class="product-price">$200 USD</p></div>
+                <div data-hover-bounds></div>
+            </div>
+            <div class="product-card" data-hover>
+                <div class="product-image"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=800&fit=crop&q=80" alt="Air Max"></div>
+                <div class="product-info"><h3 class="product-name">AIR MAX 97</h3><p class="product-price">$180 USD</p></div>
+                <div data-hover-bounds></div>
+            </div>
+            <div class="product-card" data-hover>
+                <div class="product-image"><img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=600&h=800&fit=crop&q=80" alt="Yeezy Boost"></div>
+                <div class="product-info"><h3 class="product-name">YEEZY BOOST 350</h3><p class="product-price">$220 USD</p></div>
+                <div data-hover-bounds></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">VOID</div>
+                <ul class="footer-links">
+                    <li><a href="https://t.me/Be3u4iy" target="_blank" rel="noopener" data-hover>TELEGRAM<div data-hover-bounds></div></a></li>
+                    <li><a href="privacy.html" data-hover>PRIVACY<div data-hover-bounds></div></a></li>
+                    <li><a href="terms.html" data-hover>TERMS<div data-hover-bounds></div></a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <div>© 2024 VOID STORE — ALL RIGHTS RESERVED</div>
+                <div class="designed-by">DESIGNED BY BE3U4IY</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.150.0/build/three.min.js"></script>
+    <script src="config.js"></script>
+    <script src="assets/js/cursor.js"></script>
+    <script src="assets/js/scene3d.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
